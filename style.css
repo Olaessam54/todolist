@@ -1,0 +1,135 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+
+}
+
+main div.container{
+
+    background: #333333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    
+}
+
+div.todolist{
+    margin-top: 100px;
+    margin-bottom: 100px;
+background-color: white;
+max-width:500px;
+border-radius: 10px;
+padding: 40px  30px  70px;
+display: flex;
+flex-direction: column;
+
+
+}
+div.title{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+div.title img{
+    width: 30px;
+    height: 30px;
+}
+
+
+div.row{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+div.row input {
+    background-color: rgba(220, 220, 220, 0.842);
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    width: 80%;
+    padding: 15px;
+
+}
+ div.row button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#list{
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+#list  li {
+    list-style: none;
+    padding: 12px 8px 12px 50px;
+    font-size: 18px;
+    position: relative;
+    background-color: rgba(56, 89, 160, 0.587);
+    border:none;
+    border-radius: 10px;
+}
+ #list  li span{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    margin-right: auto;
+    cursor: pointer;
+    font-size: 25px;
+}
+
+ul li::before{
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    content: "";
+    background: url(./images/unchecked.png) center/cover;
+    width:20px ;
+    height:20px ;
+    cursor: pointer;
+}
+ul li.checked{
+    text-decoration: line-through;
+}
+
+
+
+
+ul li.checked::before{
+
+   position: absolute;
+    left: 10px;
+    top: 15px;
+    content: "";
+    background: url(./images/correct.png) center/cover;
+    width:20px ;
+    height:20px ;
+    cursor: pointer;
+}
+div.completed-Active{
+    padding: 10px;
+    
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+
+    background-color: rgba(0, 255, 255, 0.137);
+    border-radius: 10px;
+}
+div.completed-Active button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
